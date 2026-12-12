@@ -1,5 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-# Replace example domain with your production domain before launch
 Sitemap: https://the-useful-edit.editstudio.workers.dev/sitemap.xml
