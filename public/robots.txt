@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace example domain with your production domain before launch
+Sitemap: https://theusefuledit.example/sitemap.xml

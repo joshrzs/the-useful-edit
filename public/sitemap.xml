@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://theusefuledit.example with your production domain before launch -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://theusefuledit.example/</loc></url>
+  <url><loc>https://theusefuledit.example/fashion</loc></url>
+  <url><loc>https://theusefuledit.example/beauty</loc></url>
+  <url><loc>https://theusefuledit.example/tech-workspace</loc></url>
+  <url><loc>https://theusefuledit.example/everyday-living</loc></url>
+  <url><loc>https://theusefuledit.example/products</loc></url>
+  <url><loc>https://theusefuledit.example/blog</loc></url>
+  <url><loc>https://theusefuledit.example/guides</loc></url>
+  <url><loc>https://theusefuledit.example/about</loc></url>
+  <url><loc>https://theusefuledit.example/contact</loc></url>
+  <url><loc>https://theusefuledit.example/affiliate-disclosure</loc></url>
+  <url><loc>https://theusefuledit.example/blog/workwear-essentials-for-a-more-versatile-wardrobe</loc></url>
+  <url><loc>https://theusefuledit.example/blog/everyday-beauty-essentials-worth-discovering</loc></url>
+  <url><loc>https://theusefuledit.example/blog/how-to-create-a-clean-and-functional-desk-setup</loc></url>
+  <url><loc>https://theusefuledit.example/blog/practical-travel-essentials-for-working-women</loc></url>
+  <url><loc>https://theusefuledit.example/blog/building-a-capsule-work-bag-for-hybrid-weeks</loc></url>
+  <url><loc>https://theusefuledit.example/blog/small-home-organization-habits-that-stick</loc></url>
+  <url><loc>https://theusefuledit.example/guides/best-desk-accessories-for-a-more-organized-workspace</loc></url>
+  <url><loc>https://theusefuledit.example/guides/everyday-work-bags-worth-exploring</loc></url>
+  <url><loc>https://theusefuledit.example/guides/beauty-tools-that-simplify-your-routine</loc></url>
+  <url><loc>https://theusefuledit.example/guides/practical-tech-accessories-for-everyday-work</loc></url>
+</urlset>
