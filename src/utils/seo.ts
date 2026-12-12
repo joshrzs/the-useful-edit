@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+﻿import { useEffect } from 'react';
 
 interface SEOOptions {
   title: string;
@@ -8,7 +8,7 @@ interface SEOOptions {
   ogImage?: string;
 }
 
-const SITE_BASE_URL = 'https://theusefuledit.example';
+const SITE_BASE_URL = 'https://the-useful-edit.editstudio.workers.dev';
 
 function upsertMeta(selector: string, attrName: string, attrValue: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(selector);
